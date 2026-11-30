@@ -9,6 +9,8 @@ The capture stage (\autoref{ch:design}) produces one session per experiment. A s
 
 A single scan of the surface contains several factors that result in lower quality reconstructions. It contains the rig frame and regions outside bounded area due to the wide field of view of the camera. It is noisy, particularly where the surface is seen at a grazing angle. It also has holes wherever relief hides part of the surface from that viewpoint. The processing pipeline turns a session of multiple of such scans into a single, clean reconstruction of the region of interest and then into numbers that describe its roughness. There are three main stages in the data processing pipeline.
 
+\hyperref[ch:introduction]{Chapter Introduction}
+
 \begin{enumerate}
 	\item \textbf{Cropping} (\autoref{sec:crop}) cuts every scan down to the square of sediment bounded by the four corner AprilTags.
 	

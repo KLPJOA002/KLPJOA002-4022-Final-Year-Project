@@ -1,0 +1,236 @@
+{
+    "InternalPDFViewer": {
+        "Embedded": true,
+        "File": "uct-thesis-template/0_main.pdf"
+    },
+    "Session": {
+        "Bookmarks": [
+            {
+                "bookmarkNumber": 1,
+                "fileName": "uct-thesis-template/4_ch4.tex",
+                "lineNumber": 221,
+                "text": "4_ch4.tex\nFor each aligned scan the tool reports accuracy (RMSE, MAE, bias, standard deviation, trimmed statistics, percentiles), the vertical error for height-field references, and coverage of the reference. It also reports completeness, precision and F-score at several distance thresholds, Chamfer and Hausdorff distances, outlier fraction and point density. Every run appends a row to a shared table with the exact parameters, reference hash and random seed, so experiments are reproducible and comparable across configurations."
+            },
+            {
+                "bookmarkNumber": 1,
+                "fileName": "uct-thesis-template/0_main.tex",
+                "lineNumber": 241,
+                "text": "0_main.tex\n%   believes the document has converged after one pass and stops, and the"
+            }
+        ],
+        "CurrentFile": "uct-thesis-template/0_main.tex",
+        "FileVersion": 1,
+        "Files": [
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/0_main.tex",
+                "FirstLine": 251,
+                "FoldedLines": "",
+                "Line": 368
+            },
+            {
+                "Col": 25,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/1_intro.tex",
+                "FirstLine": 38,
+                "FoldedLines": "",
+                "Line": 108
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/2_review.tex",
+                "FirstLine": 38,
+                "FoldedLines": "",
+                "Line": 200
+            },
+            {
+                "Col": 432,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/3_ch3.tex",
+                "FirstLine": 36,
+                "FoldedLines": "",
+                "Line": 90
+            },
+            {
+                "Col": 125,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/4_ch4.tex",
+                "FirstLine": 114,
+                "FoldedLines": "",
+                "Line": 226
+            },
+            {
+                "Col": 34,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/5_ch5.tex",
+                "FirstLine": 270,
+                "FoldedLines": "",
+                "Line": 670
+            },
+            {
+                "Col": 300,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/6_ch6.tex",
+                "FirstLine": 122,
+                "FoldedLines": "",
+                "Line": 327
+            },
+            {
+                "Col": 22,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/7_ch7.tex",
+                "FirstLine": 73,
+                "FoldedLines": "",
+                "Line": 167
+            },
+            {
+                "Col": 345,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/7_discussion.tex",
+                "FirstLine": 97,
+                "FoldedLines": "",
+                "Line": 105
+            },
+            {
+                "Col": 4,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/8_conclusions.tex",
+                "FirstLine": 24,
+                "FoldedLines": "",
+                "Line": 31
+            },
+            {
+                "Col": 115,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/9_furtherwork.tex",
+                "FirstLine": 17,
+                "FoldedLines": "",
+                "Line": 34
+            },
+            {
+                "Col": 1462,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/4022.bib",
+                "FirstLine": 95,
+                "FoldedLines": "",
+                "Line": 95
+            },
+            {
+                "Col": 8,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/thesis.bib",
+                "FirstLine": 94,
+                "FoldedLines": "",
+                "Line": 159
+            },
+            {
+                "Col": 7,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/A_gitrepo.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 6
+            },
+            {
+                "Col": 12,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/B_ethics.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 9
+            },
+            {
+                "Col": 92,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/Appendix.tex",
+                "FirstLine": 320,
+                "FoldedLines": "",
+                "Line": 329
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/iv_listofsymbols.tex",
+                "FirstLine": 128,
+                "FoldedLines": "",
+                "Line": 157
+            },
+            {
+                "Col": 46,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/i_declaration.tex",
+                "FirstLine": 38,
+                "FoldedLines": "",
+                "Line": 45
+            },
+            {
+                "Col": 26,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/0_documentproperties.tex",
+                "FirstLine": 60,
+                "FoldedLines": "",
+                "Line": 65
+            },
+            {
+                "Col": 50,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/0_glossaryentries.tex",
+                "FirstLine": 76,
+                "FoldedLines": "",
+                "Line": 93
+            },
+            {
+                "Col": 305,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/D_ECSA.tex",
+                "FirstLine": 92,
+                "FoldedLines": "",
+                "Line": 118
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/v_glossary.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 0
+            },
+            {
+                "Col": 54,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/4022_linked.bib",
+                "FirstLine": 985,
+                "FoldedLines": "",
+                "Line": 999
+            },
+            {
+                "Col": 0,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/0_titlepage.tex",
+                "FirstLine": 1,
+                "FoldedLines": "",
+                "Line": 9
+            },
+            {
+                "Col": 139,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/ii_abstract.tex",
+                "FirstLine": 26,
+                "FoldedLines": "",
+                "Line": 48
+            },
+            {
+                "Col": 355,
+                "EditorGroup": 0,
+                "FileName": "uct-thesis-template/iii_acknowledgments.tex",
+                "FirstLine": 0,
+                "FoldedLines": "",
+                "Line": 17
+            }
+        ],
+        "MasterFile": "uct-thesis-template/0_main.tex",
+        "VerticalSplit": false
+    }
+}
